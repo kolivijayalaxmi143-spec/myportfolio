@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Certificate of Appreciation</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f2f2f2;
+      padding: 40px;
+    }
+    .certificate {
+      width: 800px;
+      margin: auto;
+      background: white;
+      border: 10px solid #0b1a3a;
+      padding: 40px;
+      position: relative;
+      box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    }
+    .certificate::before, .certificate::after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 70;
+      border-style: solid;
+    }
+    .certificate::before {
+      top: 0; left: 0;
+      border-width: 80px 80px 0 0;
+      border-color: #f5b400 transparent transparent transparent;
+    }
+    .certificate::after {
+      bottom: 0; right: 0;
+      border-width: 0 0 80px 80px;
+      border-color: transparent transparent #f5b400 transparent;
+    }
+    h1 {
+      text-align: center;
+      font-size: 32px;
+      color: #0b1a3a;
+      margin-bottom: 5px;
+    }
+    h2 {
+      text-align: center;
+      font-size: 18px;
+      color: #777;
+      margin-top: 0;
+    }
+    h3 {
+      text-align: center;
+      font-size: 28px;
+      color: #0b1a3a;
+      margin: 30px 0 10px;
+      font-family: 'Great Vibes', cursive;
+    }
+    p {
+      text-align: center;
+      color: #555;
+      font-size: 14px;
+      margin: 0 60px;
+    }
+    .award {
+      text-align: center;
+      margin: 40px 0;
+    }
+    .award span {
+      display: inline-block;
+      background: #f5b400;
+      color: #0b1a3a;
+      padding: 15px 25px;
+      border-radius: 50%;
+      font-weight: bold;
+      font-size: 18px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    }
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 40px;
+      font-size: 14px;
+      color: #333;
+    }
+    .footer div {
+      width: 40%;
+      text-align: center;
+      border-top: 1px solid #333;
+      padding-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="certificate">
+    <h1>CERTIFICATE OF APPRECIATION</h1>
+    <h2>Proudly Presented To</h2>
+    <h3>Vijayalaxmi Koli</h3>
+    <p>For outstanding dedication and excellence in your work and contributions.</p>
+    <div class="award">
+      <span>2020 AWARD</span>
+    </div>
+    <div class="footer">
+      <div>Date</div>
+      <div>Signature</div>
+    </div>
+  </div>
+</body>
+</html>
